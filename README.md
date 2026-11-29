@@ -1,62 +1,80 @@
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:C77DFF&height=190&section=header&text=CALT&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
-</p>
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5b21b6,100:a855f7&height=210&section=header&text=CALT&fontSize=75&fontColor=ffffff&fontAlignY=38&desc=Graphic%20%26%20UI%2FUX%20Designer%20•%20Pixel%20Art%20•%20Cyberpunk&descAlignY=63&descSize=16&animation=fadeIn" width="100%" />
 
-<h3 align="center">
-  👾 Developer in Progress | Building & Learning
-</h3>
+<!-- Animated Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Graphic+%26+UI%2FUX+Designer;Making+pixels+behave+since+day+one;Exploring+GitHub+just+for+fun;Purple+%26+Cyberpunk+aesthetic" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/GitHub-gamemode2300--droid-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+<br/>
 
----
+<!-- Social & Contact Badges -->
+<a href="https://behance.net/YOUR_LINK">
+  <img src="https://img.shields.io/badge/Behance-Portfolio-18181B?style=for-the-badge&logo=behance&logoColor=A855F7" alt="Behance" />
+</a>
+<a href="https://dribbble.com/YOUR_LINK">
+  <img src="https://img.shields.io/badge/Dribbble-Shots-18181B?style=for-the-badge&logo=dribbble&logoColor=A855F7" alt="Dribbble" />
+</a>
+<a href="https://figma.com/@YOUR_LINK">
+  <img src="https://img.shields.io/badge/Figma-Community-18181B?style=for-the-badge&logo=figma&logoColor=A855F7" alt="Figma" />
+</a>
+<a href="mailto:gamemode2300@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-## ✨ About Me
-
-Hey! I'm **Calt** 👋
-
-- 👾 GitHub: @gamemode2300-droid
-- 🌱 Currently learning: [Your technologies]
-- 🔭 Working on: [Your current project]
-- 🎯 Goal: Building cool and useful software
-- 💜 Theme: Purple & Cyberpunk
-
----
-
-## 🛠️ Tech Stack
-
-<!-- Replace with technologies you actually use -->
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,git,vscode&theme=dark" />
-</p>
+</div>
 
 ---
 
-## 🚀 Featured Projects
+### 👾 About Me
 
-<!-- Add your best public projects here -->
-
-<p align="center">
-  More projects coming soon...
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gamemode2300-droid&show_icons=true&theme=midnight-purple&hide_border=true" height="165" />
-</p>
+```ts
+const calt = {
+  role: "Graphic & UI/UX Designer",
+  theme: "Purple & Cyberpunk",
+  whyGitHub: "Just here for fun & creative experiments",
+  focus: ["UI/UX Design", "Visual Identity", "Pixel Art"],
+  status: "Turning pixels into something worth clicking"
+};
+```
 
 ---
 
-<p align="center">
-  <i>「Dream. Code. Create. Repeat.」</i>
-</p>
+### 🎨 Toolkit
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16002B,50:6A0DAD,100:C77DFF&height=100&section=footer" width="100%" />
-</p>
+<div align="center">
+
+**Design & Visuals**
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,blender&theme=dark" alt="Design Tools" />
+
+<br/><br/>
+
+**Code Playground**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,py,git,vscode&theme=dark" alt="Dev Tools" />
+
+</div>
+
+---
+
+### 🚀 Playground & Concepts
+
+| Status | Experiment | Vibe |
+| :--- | :--- | :--- |
+| `WIP` | **UI Kits & Concepts** | Dark mode, neon accents & clean grids |
+| `SOON` | **Design → Code** | Small front-end experiments & micro-interactions |
+
+<!--
+Когда появятся коммиты и проекты, просто убери эти теги комментария, чтобы включить карточку статистики:
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gamemode2300-droid&show_icons=true&bg_color=0d1117&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&border_color=5b21b6" alt="Calt's GitHub Stats" />
+</div>
+-->
+
+<br/>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:5b21b6,100:0d1117&height=110&section=footer" width="100%" />
+</div>
